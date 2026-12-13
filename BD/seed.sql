@@ -1,7 +1,5 @@
--- ============================================================
--- CampusEventos - Datos de ejemplo
--- Solo se cargan cuando la tabla events está vacía.
--- ============================================================
+-- datos de ejemplo de campus-eventos
+-- solo se cargan cuando la tabla events esta vacia
 
 USE test_campus_eventos;
 

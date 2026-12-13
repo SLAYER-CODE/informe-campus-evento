@@ -1,32 +1,32 @@
-# Carpeta BD
+# carpeta bd
 
-Contiene todo lo relacionado con la base de datos MariaDB del proyecto.
+aqui esta todo lo de la base de datos mariadb del proyecto.
 
-| Archivo | Contenido |
+| archivo | contenido |
 |---|---|
-| `schema.sql` | Crea la base `test_campus_eventos` y las tablas `events`, `participants` y `enrollments`. |
-| `seed.sql` | Datos de ejemplo (8 eventos, 8 participantes y 15 inscripciones). |
-| `consultas.sql` | Consultas SQL que usa la API para el CRUD, las inscripciones y las estadísticas. |
-| `diagrama.mmd` | Diagrama entidad-relación en formato Mermaid. |
+| `schema.sql` | crea la base `test_campus_eventos` y las tablas events, participants y enrollments. |
+| `seed.sql` | datos de ejemplo (8 eventos, 8 participantes y 15 inscripciones). |
+| `consultas.sql` | consultas sql que usa la api para el crud, las inscripciones y las estadisticas. |
+| `diagrama.mmd` | diagrama entidad-relacion en mermaid. |
 
-## Inicializar la base
+## inicializar la base
 
 ```bash
 npm run db:init
 ```
 
-El script `server/initDb.js` ejecuta `schema.sql` y, si la tabla de eventos está
-vacía, carga `seed.sql`. También se puede ejecutar manualmente:
+el script `server/initDb.js` ejecuta `schema.sql` y, si la tabla de eventos esta
+vacia, carga `seed.sql`. tambien se puede hacer a mano:
 
 ```bash
 mariadb < BD/schema.sql
 mariadb < BD/seed.sql
 ```
 
-## Ver el diagrama
+## ver el diagrama
 
-El archivo `diagrama.mmd` se puede abrir en https://mermaid.live o renderizar con
-Mermaid CLI:
+el archivo `diagrama.mmd` se puede abrir en https://mermaid.live o generar la
+imagen con mermaid cli:
 
 ```bash
 npx @mermaid-js/mermaid-cli -i BD/diagrama.mmd -o BD/diagrama.png

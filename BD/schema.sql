@@ -1,7 +1,5 @@
--- ============================================================
--- CampusEventos - Esquema de la base de datos (MariaDB)
--- Ejecutar con: npm run db:init
--- ============================================================
+-- tablas de campus-eventos (mariadb)
+-- se pueden crear con npm run db:init
 
 CREATE DATABASE IF NOT EXISTS test_campus_eventos
   CHARACTER SET utf8mb4
