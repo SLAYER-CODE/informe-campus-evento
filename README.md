@@ -4,6 +4,8 @@ Aplicación web para gestionar eventos académicos (conferencias, talleres,
 seminarios y congresos) y sus participantes. Fue desarrollada como proyecto del
 Examen Final de Programación Web.
 
+Repositorio: <https://github.com/SLAYER-CODE/informe-campus-evento>
+
 ## Tecnologías
 
 - React 18 + Vite
@@ -106,18 +108,3 @@ src/test/          pruebas y utilidades de prueba
 
 La API guarda la información en MariaDB. La inscripción se realiza dentro de una
 transacción que bloquea el evento (`SELECT ... FOR UPDATE`) para evitar sobrecupos.
-
-## Informe
-
-El informe del Examen Final está en la raíz del repositorio:
-
-- `informe_examen_final.tex`: código fuente LaTeX.
-- `informe_examen_final.pdf`: versión compilada.
-- `imagenes/`: capturas de pantalla y diagramas usados en el informe.
-
-Para recompilarlo (dos veces, por el índice):
-
-```bash
-pdflatex informe_examen_final.tex
-pdflatex informe_examen_final.tex
-```
