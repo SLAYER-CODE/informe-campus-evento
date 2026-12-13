@@ -1,0 +1,37 @@
+erDiagram
+    EVENTS ||--o{ ENROLLMENTS : "recibe"
+    PARTICIPANTS ||--o{ ENROLLMENTS : "se inscribe"
+
+    EVENTS {
+        varchar(40) id PK
+        varchar(150) title
+        enum type "Conferencia, Taller, Seminario, Congreso"
+        text description
+        date date
+        time start_time
+        time end_time
+        varchar(150) location
+        enum modality "Presencial, Virtual, Hibrido"
+        int capacity
+        varchar(120) speaker
+        tinyint canceled
+        datetime created_at
+    }
+
+    PARTICIPANTS {
+        varchar(40) id PK
+        varchar(120) name
+        varchar(150) email UK
+        varchar(20) document_id UK
+        enum role "Estudiante, Docente"
+        varchar(120) program
+        varchar(20) phone
+        datetime created_at
+    }
+
+    ENROLLMENTS {
+        varchar(40) id PK
+        varchar(40) event_id FK
+        varchar(40) participant_id FK
+        datetime enrolled_at
+    }

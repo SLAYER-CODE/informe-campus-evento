@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+.env
+.env.local
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+.DS_Store
